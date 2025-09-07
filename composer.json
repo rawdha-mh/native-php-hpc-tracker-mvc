@@ -1,0 +1,31 @@
+{
+  "name": "rawdha/native-php-hpc-tracker-mvc",
+  "description": "Native PHP Job & Experiment Tracker (MVC-inspired)",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require-dev": {
+    "phpstan/phpstan": "^2.1",
+    "friendsofphp/php-cs-fixer": "^3.87",
+    "pestphp/pest": "^2",
+    "phpunit/phpunit": "^10",
+    "nunomaduro/collision": "^7"
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    },
+    "platform": {
+      "php": "8.2.0"
+    }
+  },
+  "scripts": {
+    "stan": "phpstan analyse -c phpstan.neon",
+    "test": "pest -q",
+    "lint": "php-cs-fixer fix --dry-run --diff",
+    "fix":  "php-cs-fixer fix"
+  }
+}

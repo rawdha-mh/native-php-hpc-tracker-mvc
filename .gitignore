@@ -1,0 +1,40 @@
+# Composer
+/vendor/
+
+# Node
+/node_modules/
+
+# IDE / editor
+/.idea/
+/.vscode/
+/nbproject/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Tooling caches & reports
+.php-cs-fixer.cache
+/var/phpstan/
+/coverage/
+/cache/
+/tmp/
+
+# App runtime & logs (adjust if you have these)
+/storage/cache/
+/storage/logs/
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+
+# Public uploads: keep folder, ignore files
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# Built assets (if you ever add a bundler)
+/public/assets/build/
+
+# Misc
+/composer.phar
