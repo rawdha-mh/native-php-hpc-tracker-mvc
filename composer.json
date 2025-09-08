@@ -5,7 +5,7 @@
   "autoload": {
     "psr-4": {
       "App\\": "src/"
-    }
+    },"files": ["src/Core/helpers.php"]
   },
   "require-dev": {
     "phpstan/phpstan": "^2.1",

@@ -1,0 +1,44 @@
+:root {
+  --bg:#fff;
+  --text:#111;
+  --muted:#666;
+  --line:#e5e7eb;
+  --primary:#2563eb;
+  --primary-ghost:#eef2ff;
+  --radius:14px;
+}
+* { box-sizing: border-box; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; color:var(--text); background:#fafafa; }
+.container { max-width: 980px; margin: 32px auto; padding: 0 16px; }
+.card { background:var(--bg); border:1px solid var(--line); border-radius: var(--radius); box-shadow: 0 2px 12px rgba(0,0,0,.04); }
+.card-header { padding:16px 18px; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:12px; }
+.card-header h1 { font-size: 26px; margin:0; }
+.toolbar { padding:12px 18px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.toolbar .spacer { flex:1; }
+.select, .input, .btn { height:36px; border-radius:10px; border:1px solid var(--line); padding:0 12px; background:#fff; }
+.select { padding-right:28px; }
+.input { width: 260px; }
+.btn { display:inline-flex; align-items:center; gap:8px; background:var(--primary); color:#fff; border:none; cursor:pointer; padding:0 14px; }
+.btn:disabled { background:#cbd5e1; cursor:not-allowed; }
+.btn.secondary { background:#fff; color:var(--text); border:1px solid var(--line); }
+.badge { background:var(--primary-ghost); color:var(--primary); border:1px solid #dbeafe; padding:4px 8px; border-radius:999px; font-size:12px; }
+
+.table-wrap { overflow:auto; border-top:1px solid var(--line); }
+table { width:100%; border-collapse: collapse; }
+thead th { position: sticky; top:0; background:#f8fafc; font-weight:600; text-align:left; border-bottom:1px solid var(--line); padding:10px 12px; }
+tbody td { border-bottom:1px solid var(--line); padding:10px 12px; vertical-align:top; }
+tbody tr:hover { background:#fbfdff; }
+.small { color:var(--muted); font-size:12px; }
+.actions { padding:14px 18px; display:flex; gap:10px; border-top:1px solid var(--line); }
+.link { color:var(--primary); text-decoration:none; }
+.controls { display:flex; gap:10px; align-items:center; }
+.chart-area {
+  position: relative;
+  min-height: 380px;   /* ← pick what you like (320–480px) */
+  width: 100%;
+}
+#cmp {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;  /* Chart.js respects container height when maintainAspectRatio: false */
+}
